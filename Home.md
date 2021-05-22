@@ -1,6 +1,6 @@
 # [GET] 게시글 가져오기
 
-URL : 
+URL : http://13.209.70.37:5000/api/post/date, http://13.209.70.37:5000/api/post/count
 
 
 
